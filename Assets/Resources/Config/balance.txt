@@ -1,0 +1,110 @@
+# 平衡数值表（Phase 1 数据驱动核心）
+# 所有游戏平衡相关的数字都集中在这里，改完保存后重新开始游戏即生效。
+# 无需改代码、无需重新编译——这就是「数据驱动」的意义。
+# 格式：key=value，支持 # 注释，键缺失或文件缺失时回退到内置默认值。
+
+# ---- 原创机制：擦弹蓄能 / 破阵 ----
+energy_max=100
+graze_radius=1.05
+graze_inner_radius=0.30
+graze_energy=7
+graze_score=5
+burst_damage=20
+burst_invuln=1.6
+burst_bullet_score=10
+
+# ---- 玩家 ----
+start_lives=3
+max_lives=5
+player_speed=5.4
+player_fire_interval=0.15
+player_bullet_damage=1
+player_bullet_speed=10.5
+max_fire_level=3
+shield_time=8
+
+# ---- 敌机基础数值（HP / 分值 / 尺寸）----
+small_hp=3
+small_score=100
+small_size=0.85
+weaver_hp=4
+weaver_score=150
+weaver_size=0.95
+gunner_hp=7
+gunner_score=220
+gunner_size=1.05
+boss_score=2000
+boss_size=2.6
+
+# ---- 新敌人（Phase 4：骷髅/野猪/精英/次元破坏者）----
+skull_hp=8
+skull_score=320
+skull_size=1.05
+skull_xp=4
+boar_hp=7
+boar_score=280
+boar_size=1.35
+boar_xp=4
+elite_hp=16
+elite_score=600
+elite_size=1.25
+elite_xp=8
+void_hp=11
+void_score=500
+void_size=1.0
+void_xp=7
+
+# ---- 敌弹速度 ----
+enemy_bullet_speed_base=4.2
+enemy_bullet_speed_per_wave=0.18
+boss_bullet_speed_base=5.0
+boss_bullet_speed_per_wave=0.22
+
+# ---- 追踪弹 / 扩散弹（Phase 4）----
+homing_bullet_speed=3.0
+homing_turn_rate=2.4
+elite_bullet_speed=5.4
+void_spread_angle=0.34
+
+# ---- 元素 / 暴击（大改版新增：火冰雷毒四元素 + 暴击 + 磁吸 + 3D 稀有奖励）----
+crit_base_mult=1.5
+element_burn_time=2.0
+element_fire_dps_per_level=1.0
+element_poison_time=3.0
+element_poison_dps_per_level=0.6
+element_slow_time=1.5
+element_slow_per_level=0.15
+element_chain_radius=2.2
+magnet_base_radius=1.6
+rift_kills_per_reward=5
+
+# ---- 掉落 / 连击 / 射线点选 ----
+pickup_chance=0.14
+pickup_score=50
+combo_window=2.2
+max_combo=9
+click_damage=2
+
+# ---- 技能系统 / 经验（Phase 3）----
+xp_small=1
+xp_weaver=2
+xp_gunner=3
+xp_boss=24
+xp_next_base=10
+xp_next_growth=7
+
+# ---- 时空切换（Phase 2）----
+shift_freeze_time=0.28
+shift_time_scale=0.15
+shift_transition_time=0.9
+shift_crack_time=0.6
+shift_fov=55
+shift_scroll_speed=7
+shift_env_depth=30
+
+# ---- 局外货币 / 天赋树（Phase 5）----
+# 星尘结算：得分/100（向下取整）+ 到达波次 × 每波奖励 + 通关加成（失败也给波次奖励）
+talent_node_cost=100
+currency_per_100_score=1
+currency_per_wave=20
+currency_win_bonus=150
