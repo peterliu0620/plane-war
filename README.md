@@ -64,7 +64,7 @@ docs/                   # 设计文档、重构记录、Phase 0–8 执行记录
 
 ## 运行
 
-1. **直接体验**：在 [Releases](../../releases) 下载 `PlaneWar-Windows-x64.zip`，解压后运行 `PlaneWar.exe`。
+1. **直接体验**：在 [Releases](https://github.com/peterliu0620/plane-war/releases/tag/v1.0.0) 下载 `PlaneWar-Windows-x64.zip`（约 64 MB），解压后运行 `PlaneWar.exe`。
 2. **从源码打开**：用 Unity 2022.3.62f3c1（团结引擎 1.6.12）打开仓库根目录，打开 `Assets/Scenes/PlaneWar.unity`，点击 Play。场景在编辑状态下是空的，进入 Play 后由 `Bootstrap` 自举生成对象，按 `Enter` 开始。
 3. **调数值**：修改 `Assets/Resources/Config/` 下的 txt 配置表即可，不需要改代码。
 
